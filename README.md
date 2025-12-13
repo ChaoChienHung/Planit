@@ -61,11 +61,12 @@ Planit/
 - Backend storage suggested for multi-user apps (Python + DB).
 
 ### **2. Calendar Views**
-- **Month View**: Grid layout with dynamic days.
-- **Week View**: Horizontal timeline with days as columns.
-- **Day View**: Hourly schedule view.
+- **Day View**: Hourly schedule with tasks displayed at corresponding times.
+- **Week View**: Horizontal timeline with days as columns, showing task blocks.
+- **Month View**: Grid layout with dynamic days, highlights today’s date.
+- **Year View (Optional)**: 12-month overview with task indicators.
 - Highlight today’s date.
-- Indicate dates with tasks visually.
+- Users can select default view upon login.
 
 ### **3. Task Management**
 - Add task/event to a specific date.
@@ -73,6 +74,7 @@ Planit/
 - Task persistence options:
   - **Front-end only**: `localStorage` or in-memory JS object (prototype/testing).
   - **Backend**: REST API with Python (Flask/FastAPI) for multi-user persistence.
+- Task color-coding by category or priority.
 
 ### **4. Animated Planet Background**
 - CSS or Canvas-based orbiting planets.
@@ -96,18 +98,23 @@ Planit/
     to { transform: rotate(360deg) translateX(100px); }
 }
 ```
-### **5. Additional Enhancements**
-- Task color-coding by category/priority.
-- Dark mode toggle.
-- Responsive design for mobile and tablet.
 
 ---
+
+### **5. Additional Enhancements**
+- Dark mode toggle.
+- Responsive design for mobile, tablet, and desktop.
+- Smooth transitions between Day, Week, Month, and Year views.
+- Optional interactive task animations (e.g., flying into the timetable).
 
 ### **Backend Suggestions**
 - **Python (Flask/FastAPI)** is recommended for:
   - Login/authentication.
   - CRUD operations for tasks/events.
   - Handling multiple users.
+- **API Endpoints Example**:
+ - Add, fetch, and delete tasks.
+- Frontend interacts via `fetch()` or `axios`.
 
 - **API Endpoints example:**
   - `POST /tasks` → Add a task.
