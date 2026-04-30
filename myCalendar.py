@@ -10,16 +10,23 @@ month = current_date.month
 day = current_date.day
 
 while True:
-    print()
+    print(f"------------------------")
     print(f"Current date: {current_date.strftime('%Y-%m-%d')}")
+    print(f"------------------------")
     print("How can I help you?")
     print()
-    print("(1) Add\n(2) Subtract\n(3) Check your todo dates\n(4) Today\n(5) Jump to a specific date\n(6) Exit\n")
+    print("(1) Add")
+    print("(2) Subtract")
+    print("(3) Check your todo dates")
+    print("(4) Today")
+    print("(5) Jump to a specific date")
+    print("(6) Exit")
+    print()
     prompt: str = input("Your prompt: ")
-    print("--------------------------------")
+    print("----------------------------------------------------------------")
     
     if prompt == '6':
-        print("Exiting the program...")
+        print("Exiting the calendar...")
         break
 
     elif prompt == '1':
@@ -52,6 +59,6 @@ while True:
         except ValueError:
             print("Invalid date format. Please use YYYY-MM-DD.")
 
-    print("\n----------------------------------------------------------------")
+    print("----------------------------------------------------------------")
 
-print("Exited") 
+print("Thank you for using the calendar!")
