@@ -7,7 +7,7 @@ Planit is a personal, space-themed calendar app (the name plays on "planet"): an
 1. Clone the repository and enter it:
 
    ```bash
-   git clone https://github.com/ChaoChienHung/calendarEx.git Planit
+   git clone https://github.com/ChaoChienHung/Planit.git
    cd Planit
    ```
 
