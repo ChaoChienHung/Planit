@@ -1,6 +1,8 @@
 # Planit
 
-Planit is a personal, space-themed calendar app (the name plays on "planet"): an interactive calendar web page plus a small Python terminal date navigator. Today it is a static HTML/CSS/JS month view with no build step or backend; the full target design (login, day/week views, task management, orbiting-planet background) is in [docs/design/planit-design.md](docs/design/planit-design.md).
+Planit is a personal project to build a customizable, space-themed calendar app using a universe-inspired aesthetic that plays on "planet" in its name. It starts as a local-first personal calendar for daily tasks and personalized scheduling tools—with user login, backend, external calendar sync, and the full target design (day/week views, task management, orbiting-planet background) documented in [docs/design/planit-design.md](docs/design/planit-design.md).
+
+Today, the repository contains a static HTML/CSS/JS month-view calendar prototype (with no build step or backend) plus a small Python terminal date navigator.
 
 ## Quick start
 
@@ -28,7 +30,6 @@ Planit/
 ├── style.css         # Calendar prototype styles
 ├── script.js         # Month-grid rendering and month navigation
 ├── cli.py            # Terminal date navigator (Python stdlib)
-├── DevNotes.md       # Author's development notes
 ├── docs/             # Design docs; classification in docs/README.md
 │   ├── design/       # Target design and planned architecture
 │   └── README.md     # docs/ classification, placement rules, and feature navigation
@@ -63,7 +64,6 @@ This is the only full map of which file owns what; other files link here in one 
 - **Project and documentation entry points**
   - `README.md`: Shared entry point (quick start, terminology, repository map, everyday workflow, this map).
   - `docs/README.md`: `docs/` classification, placement rules, and feature-to-doc navigation.
-  - `DevNotes.md`: The author's informal development notes (personal goals and working notes).
 
 - **Agent guidance and detailed docs**
   - `AGENTS.md`: Agent essentials, repo-wide invariants, and entry points.

@@ -31,7 +31,6 @@ open index.html                # Manual check: month grid renders, prev/next mon
 ### Never
 
 - Commit secrets, API keys, tokens, credentials, or URLs containing sensitive parameters.
-- Edit `DevNotes.md` unless the author asks; it is the author's personal notes.
 - Treat unassigned items in `TODO.md` or `REVIEW.md` as active work to resume.
 - Describe planned features as implemented in `README.md`; planned work belongs in `docs/design/` and `TODO.md`.
 

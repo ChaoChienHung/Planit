@@ -17,15 +17,15 @@
 ## Agent-friendly
 
 - [ ] Replace the placeholder task dates in `cli.py` option (3)
-  - **Context:** "Check your todo dates" prints three hard-coded offsets from today instead of real tasks.
+  - **Context:** "Check your todo dates" prints three hard-coded offsets from today instead of real tasks; `cli.py` stays as a companion date calculator and should read/write the same JSON task format as the web app.
   - **Scope:** `cli.py`.
   - **Acceptance:** Option (3) lists stored tasks (or says there are none); `python3 -m py_compile cli.py` passes.
 
 ## Author-driven
 
-- [ ] Choose the first target-design feature to build
-  - **Decision needed:** Which item from [docs/design/planit-design.md](docs/design/planit-design.md) comes next (e.g., day/week views, task management with `localStorage`, planet background, login), and whether to adopt the target folder structure now.
-  - **Acceptance:** A scoped Agent-friendly task is added here.
+- [ ] Lock the Phase 1 personal MVP spec
+  - **Decision needed:** Direction is set to a local-first personal MVP (no login/backend yet, no revision tasks, keep `cli.py`). Finalize the shared JSON task schema for web + `cli.py`, the Planit space-theme visual baseline, and the initial daily-task interactions.
+  - **Acceptance:** Scoped Agent-friendly tasks for Phase 1 are added above.
 
 ## Discussion
 
@@ -35,5 +35,5 @@ Future enhancements (not yet approved tasks):
 - Drag-and-drop task management.
 - Notifications/reminders.
 - User profile customization.
-- Integration with external calendar APIs (Google Calendar, Outlook).
+- Integration with external calendar APIs (Google Calendar, Outlook), including using Google Calendar as a sync intermediary with Mentorion or direct Mentorion–Planit sync.
 - Rename the page title/header/footer from "My Calendar" to "Planit"?

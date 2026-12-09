@@ -4,6 +4,14 @@ The full-featured calendar Planit aims to become: a calendar web app with login,
 
 ---
 
+## Scope & phasing
+
+- **Phase 1 (Personal MVP)**: Build a local-first personal web app first (no login or backend yet) with the Planit space theme, daily tasks, and a JSON data format shared with `cli.py` (which remains as a companion CLI for date calculations and local task access).
+- **Later phases**: Add user authentication, a multi-user backend, and external sync—such as using Google Calendar as a sync intermediary with Mentorion, or direct Mentorion–Planit integration.
+- **Out of scope**: Spaced-repetition / revision tasks are intentionally excluded from Planit because they are handled by the separate Mentorion project.
+
+---
+
 ## Project overview
 
 Target functionality:
