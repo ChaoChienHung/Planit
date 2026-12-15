@@ -6,6 +6,8 @@
 - Record scope and dependencies only when they affect implementation.
 - Keep long-term ideas here until they are accepted, rejected, or completed.
 - Planned features already specified in [docs/design/planit-design.md](docs/design/planit-design.md) are not repeated here; add a task when one is scheduled.
+- A task may be a broad direction with optional sub-items nested two spaces under it (`  - [ ]`). Put acceptance on the parent when the sub-items are steps toward it, or on each sub-item when they ship separately.
+- Check a parent only after every sub-item is checked or removed; `python3 tools/check_docs.py` flags a checked item with an unchecked sub-item.
 
 ## Task classification
 
